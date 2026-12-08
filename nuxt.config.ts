@@ -33,8 +33,13 @@ export default defineNuxtConfig({
     },
   },
   css: ["../assets/sass/app.scss"],
-  modules: ["@nuxtjs/i18n", "@nuxt/image", "nuxt-gtag", "nuxt-swiper"],
+  modules: ["@nuxtjs/i18n", "@nuxt/image", "nuxt-gtag"],
   plugins: ["../plugins/click-outside.js"],
+  vue: {
+    compilerOptions: {
+      isCustomElement: (tag) => tag.startsWith("swiper-"),
+    },
+  },
   i18n: {
     locales: [
       { code: "ja", name: "日本語", iso: "ja", file: "ja.json" },
