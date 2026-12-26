@@ -3,6 +3,13 @@
     <!-- トピックス -->
     <h1 class="heading">{{ $t("heading.topics") }}</h1>
     <Card
+      href="https://arkw.work/doujin/"
+      src="topics/comiket"
+      title="「コミックマーケット109」に出展します!!"
+      description="2026年12月29～31日開催「コミックマーケット109」にて、新作含む技術書やWindows向けゲームCDを頒布します! 場所は2日目 (水曜日) 東7ホール R11b」です。ぜひお越しください!!"
+      height-auto
+    />
+    <Card
       href="https://note.com/arkw0/n/n5289722646f0"
       src="topics/windef"
       title="「Windows セキュリティの重要な警告」ダイアログ"
@@ -95,7 +102,7 @@
       <Skill src="vue" title="Vue.js" lv="5" />
       <Skill src="nuxt" title="Nuxt.js" lv="5" />
       <Skill src="python" title="Python" lv="4" />
-      <Skill src="chunithm" title="チュウニズム Mate" lv="4" />
+      <Skill src="chunithm" title="チュウニズム Mate PLUS" lv="4" />
       <Skill src="ongeki" title="オンゲキ Re:Fresh" lv="3" />
       <Skill src="illustrator" title="Adobe Illustrator" lv="3" />
       <Skill src="indesign" title="Adobe InDesign" lv="3" />

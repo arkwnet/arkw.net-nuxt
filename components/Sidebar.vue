@@ -276,6 +276,31 @@
       <br />
       <h2>
         <span>{{ $t("software.type.main.webapp") }}</span>
+        {{ $t("software.type.sub.utility") }}
+      </h2>
+      <div class="box">
+        <Card
+          href="https://arkw.net/products/web/venuenavui/"
+          src="products/venuenavi"
+          title="Venue Navi"
+          description="地図の代わりに近隣スポット10箇所だけを文字で表示するウェブアプリ"
+        />
+        <Card
+          href="https://arkw.net/products/web/mimerge/"
+          src="products/mimerge"
+          title="MiMerge"
+          description="1～2つのMisskeyユーザのフォローやフォロワーを一覧比較できるウェブアプリ"
+        />
+        <Card
+          href="https://arkw.net/products/web/atck/"
+          src="products/atck"
+          title="Article Checker"
+          description="文章を検査し、「日本語の使い方」や「読みやすさ」をチェックするツール"
+        />
+      </div>
+      <br />
+      <h2>
+        <span>{{ $t("software.type.main.webapp") }}</span>
         {{ $t("software.type.sub.generator") }}
       </h2>
       <div class="box">
@@ -341,18 +366,6 @@
         {{ $t("software.type.sub.other") }}
       </h2>
       <div class="box">
-        <Card
-          href="https://arkw.net/products/web/atck/"
-          src="products/atck"
-          title="Article Checker"
-          description="文章を検査し、「日本語の使い方」や「読みやすさ」をチェックするツール"
-        />
-        <Card
-          href="https://arkw.net/products/web/mimerge/"
-          src="products/mimerge"
-          title="MiMerge"
-          description="1～2つのMisskeyユーザのフォローやフォロワーを一覧比較できるウェブアプリ"
-        />
         <Card
           href="https://arkw.net/products/web/missdui/"
           src="products/missdui"
