@@ -27,12 +27,13 @@ import NaviImage from "./NaviImage.vue"
 import "../assets/sass/hooper.scss"
 
 const slides = [
-  { href: "https://arkw.work/doujin/", src: "c109.webp" },
   { src: "arkw_lab.webp" },
   {
     href: "https://arkw.net/products/pc_game/more_subway_nagoya/",
     src: "more_subway_nagoya.webp",
   },
+
+  { href: "https://arkw.work/doujin/", src: "doujin.webp" },
   {
     href: "https://arkw.net/products/pc_game/hakotan/",
     src: "hakotan.webp",
